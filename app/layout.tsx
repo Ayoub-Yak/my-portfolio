@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Ayoub | Software Engineering Student Portfolio",
-  description: "Explore the software engineering projects and full-stack applications built by Ayyub, featuring Java, Spring Boot, React, and React Native.",
+  description: "Explore the software engineering projects and full-stack applications built by Ayoub, featuring Java, Spring Boot, React, and React Native.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
